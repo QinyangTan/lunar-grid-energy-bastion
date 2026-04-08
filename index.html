@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lunar Grid: Energy Bastion</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <p class="eyebrow">Reactor Defense Prototype</p>
+        <h1>Lunar Grid: Energy Bastion</h1>
+        <p class="lede">
+          A maintainable HTML5 moon-base defense game inspired by a classic web
+          title, rebuilt with modular ES modules, deterministic wave data, and a
+          clean reactor-protection loop.
+        </p>
+
+        <div class="stats">
+          <article>
+            <span class="label">Score</span>
+            <strong id="scoreValue">0</strong>
+          </article>
+          <article>
+            <span class="label">Core Integrity</span>
+            <strong id="integrityValue">100%</strong>
+          </article>
+          <article>
+            <span class="label">Pilot Hull</span>
+            <strong id="hullValue">4</strong>
+          </article>
+          <article>
+            <span class="label">Best</span>
+            <strong id="bestValue">0</strong>
+          </article>
+          <article>
+            <span class="label">Wave</span>
+            <strong id="waveValue">1</strong>
+          </article>
+        </div>
+
+        <div class="controls">
+          <button id="startButton" type="button">Begin Watch</button>
+          <button id="pauseButton" type="button">Pause</button>
+        </div>
+
+        <ul class="notes">
+          <li>Move with `WASD`, arrows, mouse, or touch.</li>
+          <li>Hold `Space` to fire interceptor rounds at the nearest threat.</li>
+          <li>Catch amber cells for overclock and teal capsules for hull or core repairs.</li>
+        </ul>
+      </section>
+
+      <section class="game-panel">
+        <div class="status-strip">
+          <span>Mission: Hold the lunar grid</span>
+          <span id="waveLabel">Warmup Ring</span>
+        </div>
+        <div class="canvas-frame">
+          <canvas id="gameCanvas" width="480" height="800" aria-label="Game canvas"></canvas>
+          <div id="overlay" class="overlay"></div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
