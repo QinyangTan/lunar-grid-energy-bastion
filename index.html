@@ -9,13 +9,21 @@
   <body>
     <main class="shell">
       <section class="hero">
-        <p class="eyebrow">Reactor Defense Prototype</p>
+        <div class="hero-head">
+          <p class="eyebrow">Operations Console</p>
+          <p class="mission-chip">Moon Sector S4 / Live Sim</p>
+        </div>
+
         <h1>Lunar Grid: Energy Bastion</h1>
         <p class="lede">
-          A maintainable HTML5 moon-base defense game inspired by a classic web
-          title, rebuilt with modular ES modules, deterministic wave data, and a
-          clean reactor-protection loop.
+          A moon-base reactor defense remake framed like a command console, with
+          measured telemetry, system readouts, and a clean orbit-watch loop.
         </p>
+
+        <div class="controls">
+          <button id="startButton" type="button">Begin Watch</button>
+          <button id="pauseButton" type="button">Pause</button>
+        </div>
 
         <div class="stats">
           <article>
@@ -40,16 +48,20 @@
           </article>
         </div>
 
-        <div class="controls">
-          <button id="startButton" type="button">Begin Watch</button>
-          <button id="pauseButton" type="button">Pause</button>
-        </div>
-
-        <ul class="notes">
-          <li>Move with `WASD`, arrows, mouse, or touch.</li>
-          <li>Hold `Space` to fire interceptor rounds at the nearest threat.</li>
-          <li>Catch amber cells for overclock and teal capsules for hull or core repairs.</li>
-        </ul>
+        <section class="subsystems">
+          <article>
+            <h2>Flight Inputs</h2>
+            <p>Move with `WASD`, arrows, mouse, or touch.</p>
+          </article>
+          <article>
+            <h2>Defense Cycle</h2>
+            <p>Hold `Space` to fire interceptor rounds at the nearest threat.</p>
+          </article>
+          <article>
+            <h2>Support Drops</h2>
+            <p>Catch amber cells for overclock and teal capsules for hull or core repairs.</p>
+          </article>
+        </section>
       </section>
 
       <section class="game-panel">
@@ -60,6 +72,10 @@
         <div class="canvas-frame">
           <canvas id="gameCanvas" width="480" height="800" aria-label="Game canvas"></canvas>
           <div id="overlay" class="overlay"></div>
+        </div>
+        <div class="panel-footer">
+          <span>Console view / telemetry sync</span>
+          <span>Demo scene available at `?demo=1`</span>
         </div>
       </section>
     </main>
